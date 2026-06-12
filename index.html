@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="Retro Sound Festival: tres días de Rock, Soul y R&B de los 60, 70 y 80. Sevilla, 12-14 de septiembre de 2026." />
+  <title>Retro Sound Festival · Rock · Soul · R&B</title>
+
+  <!-- Tipografías de cartel: Anton (titulares condensados) + Work Sans (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Enlace para saltar al contenido: ayuda a usuarios de teclado/lectores de pantalla (accesibilidad) -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== CABECERA + NAVEGACIÓN ===== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="logo" href="#inicio">RETRO<span>·</span>SOUND</a>
+      <ul class="nav__links">
+        <li><a href="#cartel">Cartel</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#sonido">Sonido</a></li>
+        <li><a class="nav__cta" href="#entradas">Entradas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===== HERO ===== -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <p class="eyebrow">Sevilla · 12–14 Sept 2026</p>
+        <h1 id="hero-title" class="hero__title">
+          Retro Sound<br><span class="hero__title--accent">Festival</span>
+        </h1>
+        <p class="hero__tagline">
+          Tres noches de Rock, Soul y R&amp;B. El sonido analógico
+          de los 60, 70 y 80 vuelve a sonar alto.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#entradas">Consigue tu entrada</a>
+          <a class="btn btn--ghost" href="#cartel">Ver el cartel</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CARTEL / LINE-UP ===== -->
+    <section id="cartel" class="lineup" aria-labelledby="lineup-title">
+      <h2 id="lineup-title" class="section-title">El cartel</h2>
+      <p class="section-intro">
+        Bandas en directo, sin pistas grabadas. Solo amplificadores,
+        vientos y groove.
+      </p>
+
+      <ul class="lineup__grid">
+        <li class="act">
+          <span class="act__day">Viernes</span>
+          <h3 class="act__name">The Velvet Echoes</h3>
+          <p class="act__genre">Soul · Motown</p>
+        </li>
+        <li class="act">
+          <span class="act__day">Sábado</span>
+          <h3 class="act__name">Brass &amp; Thunder</h3>
+          <p class="act__genre">Funk · R&amp;B</p>
+        </li>
+        <li class="act">
+          <span class="act__day">Domingo</span>
+          <h3 class="act__name">Midnight Riders</h3>
+          <p class="act__genre">Rock clásico</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== GALERÍA (aquí van TUS 3 imágenes optimizadas .webp) ===== -->
+    <section id="galeria" class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" class="section-title">El ambiente</h2>
+
+      <div class="gallery__grid">
+        <!--
+          <picture> con fuente .webp y respaldo .jpg.
+          Sustituye los src por tus archivos reales en assets/img/.
+          El atributo alt DEBE describir la imagen (clave para accesibilidad).
+        -->
+        <figure class="gallery__item">
+          <picture>
+            <source srcset="assets/img/vinilo.webp" type="image/webp" />
+            <img src="assets/img/vinilo.jpg"
+                 alt="Disco de vinilo girando sobre un tocadiscos vintage"
+                 width="600" height="600" loading="lazy" />
+          </picture>
+        </figure>
+
+        <figure class="gallery__item">
+          <picture>
+            <source srcset="assets/img/banda.webp" type="image/webp" />
+            <img src="assets/img/banda.jpg"
+                 alt="Banda de soul tocando en directo bajo luces cálidas"
+                 width="600" height="600" loading="lazy" />
+          </picture>
+        </figure>
+
+        <figure class="gallery__item">
+          <picture>
+            <source srcset="assets/img/guitarra.webp" type="image/webp" />
+            <img src="assets/img/guitarra.jpg"
+                 alt="Guitarra eléctrica de los años 70 apoyada en un amplificador"
+                 width="600" height="600" loading="lazy" />
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== SONIDO (audio + vídeo, controles visibles, SIN autoplay invasivo) ===== -->
+    <section id="sonido" class="media" aria-labelledby="media-title">
+      <h2 id="media-title" class="section-title">Escucha el ambiente</h2>
+      <p class="section-intro">Un adelanto de lo que sonará en el festival.</p>
+
+      <div class="media__grid">
+        <div class="media__card">
+          <h3 class="media__label">Avance en audio</h3>
+          <!-- controls visible, sin autoplay -->
+          <audio class="media__audio" controls preload="none">
+            <source src="assets/audio/promo.mp3" type="audio/mpeg" />
+            Tu navegador no admite el elemento de audio.
+          </audio>
+        </div>
+
+        <div class="media__card">
+          <h3 class="media__label">Vídeo promocional</h3>
+          <!-- controls visible, sin autoplay; muted+playsinline solo para compatibilidad -->
+          <video class="media__video" controls preload="metadata"
+                 poster="assets/img/video-poster.jpg">
+            <source src="assets/audio/promo.mp4" type="video/mp4" />
+            Tu navegador no admite el elemento de vídeo.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ENTRADAS (CTA principal) ===== -->
+    <section id="entradas" class="tickets" aria-labelledby="tickets-title">
+      <div class="tickets__inner">
+        <h2 id="tickets-title" class="section-title section-title--light">Entradas</h2>
+        <p class="tickets__price">Abono 3 días · <strong>49 €</strong></p>
+        <p class="tickets__note">Aforo limitado. Acceso para mayores de 16 años.</p>
+        <a class="btn btn--primary btn--lg" href="#entradas">Comprar abono</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIE ===== -->
+  <footer class="site-footer">
+    <p class="site-footer__brand">RETRO·SOUND FESTIVAL</p>
+    <p class="site-footer__small">Sevilla · 12–14 septiembre 2026 · Proyecto académico DAW</p>
+  </footer>
+</body>
+</html>
