@@ -277,6 +277,7 @@ ul { list-style: none; }
 }
 .media__audio { width: 100%; }
 .media__video { width: 100%; border-radius: var(--radius); }
+.media__grid--single { max-width: 560px; }
 
 /* ---------- 10. ENTRADAS (CTA) ---------- */
 .tickets {

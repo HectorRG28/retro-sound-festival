@@ -86,35 +86,25 @@
 
       <div class="gallery__grid">
         <!--
-          <picture> con fuente .webp y respaldo .jpg.
-          Sustituye los src por tus archivos reales en assets/img/.
-          El atributo alt DEBE describir la imagen (clave para accesibilidad).
+          Imágenes en formato .webp (RA3). El atributo alt describe cada imagen
+          (clave para accesibilidad, RA5).
         -->
         <figure class="gallery__item">
-          <picture>
-            <source srcset="assets/img/vinilo.webp" type="image/webp" />
-            <img src="assets/img/vinilo.jpg"
-                 alt="Disco de vinilo girando sobre un tocadiscos vintage"
-                 width="600" height="600" loading="lazy" />
-          </picture>
+          <img src="assets/img/vinilo.webp"
+               alt="Tocadiscos vintage reproduciendo un disco de vinilo"
+               width="1000" height="1000" loading="lazy" />
         </figure>
 
         <figure class="gallery__item">
-          <picture>
-            <source srcset="assets/img/banda.webp" type="image/webp" />
-            <img src="assets/img/banda.jpg"
-                 alt="Banda de soul tocando en directo bajo luces cálidas"
-                 width="600" height="600" loading="lazy" />
-          </picture>
+          <img src="assets/img/banda.webp"
+               alt="Banda de soul tocando en directo bajo luces cálidas"
+               width="1000" height="1000" loading="lazy" />
         </figure>
 
         <figure class="gallery__item">
-          <picture>
-            <source srcset="assets/img/guitarra.webp" type="image/webp" />
-            <img src="assets/img/guitarra.jpg"
-                 alt="Guitarra eléctrica de los años 70 apoyada en un amplificador"
-                 width="600" height="600" loading="lazy" />
-          </picture>
+          <img src="assets/img/guitarra.webp"
+               alt="Guitarra eléctrica Les Paul junto a un amplificador Marshall"
+               width="1000" height="1000" loading="lazy" />
         </figure>
       </div>
     </section>
@@ -124,21 +114,12 @@
       <h2 id="media-title" class="section-title">Escucha el ambiente</h2>
       <p class="section-intro">Un adelanto de lo que sonará en el festival.</p>
 
-      <div class="media__grid">
-        <div class="media__card">
-          <h3 class="media__label">Avance en audio</h3>
-          <!-- controls visible, sin autoplay -->
-          <audio class="media__audio" controls preload="none">
-            <source src="assets/audio/promo.mp3" type="audio/mpeg" />
-            Tu navegador no admite el elemento de audio.
-          </audio>
-        </div>
-
+      <div class="media__grid media__grid--single">
         <div class="media__card">
           <h3 class="media__label">Vídeo promocional</h3>
-          <!-- controls visible, sin autoplay; muted+playsinline solo para compatibilidad -->
+          <!-- controls visible, SIN autoplay invasivo (RA4). Póster ligero en webp -->
           <video class="media__video" controls preload="metadata"
-                 poster="assets/img/video-poster.jpg">
+                 poster="assets/img/video-poster.webp">
             <source src="assets/audio/promo.mp4" type="video/mp4" />
             Tu navegador no admite el elemento de vídeo.
           </video>
